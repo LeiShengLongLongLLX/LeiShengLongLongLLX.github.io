@@ -48,3 +48,20 @@ nav{height:auto;flex-wrap:wrap;gap:8px 16px;font-size:13px;padding:10px 0}.brand
 .layout{display:flex;flex-direction:column;margin:24px auto;gap:0}aside{display:contents}.cv{order:3;margin-top:30px;padding:18px 0}
 .profile{display:flex;align-items:center;gap:16px;text-align:left;font-size:14px}.profile h2{margin:0;font-size:22px}img{width:26%;max-width:114px;margin:0}aside a{font-size:12px}
 h1,h2{font-size:21px}.intro small{left:80px;top:3px}.intro{font-size:16px}.row{gap:12px}.lab{padding:16px}b{font-size:16px}section{margin-top:28px}}
+
+body,.brand,.profile h2{font-family:"Microsoft YaHei","微软雅黑",sans-serif}
+.language{display:inline-block;color:var(--accent);border:1px solid #bbced1;border-radius:5px;padding:2px 10px;font-size:14px}
+.intro{display:block}
+aside{border-right:1px solid var(--line);padding-right:clamp(16px,2vw,32px)}
+.profile{padding-bottom:12px}
+.contact{margin:0 0 20px}
+.contact dt{color:#536875;font-size:13px;margin-top:10px}
+.contact dd{margin:0;overflow-wrap:anywhere}
+.cv{padding:16px 0}
+.cv ol{list-style:none;padding:0;margin:10px 0}
+.cv li{margin-bottom:10px}
+.cv small{font-size:13px}
+@media(max-width:760px){
+aside{display:block;border:0;border-bottom:1px solid var(--line);padding:0;margin-bottom:24px}
+.profile{display:block;text-align:left}.profile img{margin:0 0 8px}.brand{width:auto}.cv{margin-top:0}
+}
