@@ -1,23 +1,23 @@
 *{box-sizing:border-box}
-:root{--accent:#20757c;--line:#d9e4e9;scroll-padding-top:110px}
-body{margin:0;background:#f8fafc;color:#1e293b;font:16px/1.8 Inter,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+:root{--accent:#000;--line:#ddd;scroll-padding-top:110px}
+body{margin:0;background:#fafafa;color:#000;font:16px/1.8 Inter,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
 nav,.layout,footer{width:min(1190px,90%);margin:auto}
-header{position:sticky;top:0;z-index:2;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e2e8f0}
+header{position:sticky;top:0;z-index:2;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #ddd}
 nav,.row{display:flex;align-items:center}
-nav{gap:36px;height:76px;color:#475569;font-size:15px;font-weight:500}
+nav{gap:36px;height:76px;color:#000;font-size:15px;font-weight:500}
 a{color:inherit;text-decoration:none;transition:color .15s}
-.brand,.profile h2{font:bold 32px/1.5 "Segoe Script","Bradley Hand",cursive;color:#1e293b;letter-spacing:-1px}
+.brand,.profile h2{font:bold 32px/1.5 "Segoe Script","Bradley Hand",cursive;color:#000;letter-spacing:-1px}
 .brand{margin-right:auto;font-size:28px}
 span,small,.on,a:hover,summary:hover,strong,aside a,main>a{color:var(--accent)}
-.on{box-shadow:0 2px var(--accent)}
+.on{box-shadow:0 2px #888}
 .layout{display:grid;grid-template-columns:27% 1fr;gap:6%;margin:44px auto 64px}
 .profile{text-align:center;padding-bottom:26px}
-img{display:block;width: min(76%,210px);border-radius:8px;box-shadow:0 3px 12px #16364a12;margin:0 auto 14px}
+img{display:block;width: min(76%,210px);border-radius:8px;box-shadow:0 3px 12px #00000012;margin:0 auto 14px}
 h1,h2,h3,p{margin:0}
 h1,h2{font-size:25px;line-height:1.55;font-weight:650}
-h1,section h2{display:table;padding-bottom:2px;background:linear-gradient(#a9d3d6,#a9d3d6) no-repeat bottom left/40% 3px;margin:0 0 15px}
+h1,section h2{display:table;padding-bottom:2px;background:linear-gradient(#ccc,#ccc) no-repeat bottom left/40% 3px;margin:0 0 15px}
 .profile h2{margin-bottom:4px}
-p,em,footer{color:#475569}
+p,em,footer{color:#000}
 aside a,details p,footer{font-size:14px}
 .cv{border-top:1px solid var(--line);padding:20px 12px}
 .cv h3{margin-bottom:6px}
@@ -28,7 +28,7 @@ details[open] summary:after{content:"−"}
 details p{padding-bottom:14px}
 .intro{display:grid;align-items:center;grid-template-columns:1fr 26%;gap:5%;font-size:17px;line-height:1.95}
 .intro>div{position:relative}
-.intro small{position:absolute;top:7px;left:97px;color:#64748b;font-weight:400;font-size:16px}
+.intro small{position:absolute;top:7px;left:97px;color:#000;font-weight:400;font-size:16px}
 .diagram{width:100%}
 small{font-size:14px;font-weight:600;letter-spacing:.4px}
 section{margin-top:40px}
@@ -40,7 +40,7 @@ em{margin-left:auto;white-space:nowrap;font-style:normal;color:var(--accent);fon
 .lab{display:block;background:white;padding:20px 24px;border:1px solid var(--line);border-radius:10px;margin-top:22px}
 .lab h3{font-size:20px;margin:3px 0}
 .lab p{margin-bottom:10px}
-.lab:hover{border-color:var(--accent)}
+.lab:hover{border-color:#888}
 footer{border-top:1px solid var(--line);padding:20px 0}
 @media(max-width:1000px){.diagram,em{display:none}.intro{display:block}.profile h2{font-size:24px}}
 @media(max-width:760px){
@@ -50,12 +50,12 @@ nav{height:auto;flex-wrap:wrap;gap:8px 16px;font-size:13px;padding:10px 0}.brand
 h1,h2{font-size:21px}.intro small{left:80px;top:3px}.intro{font-size:16px}.row{gap:12px}.lab{padding:16px}b{font-size:16px}section{margin-top:28px}}
 
 body,.brand,.profile h2{font-family:"Microsoft YaHei","微软雅黑",sans-serif}
-.language{display:inline-block;color:var(--accent);border:1px solid #bbced1;border-radius:5px;padding:2px 10px;font-size:14px}
+.language{display:inline-block;color:var(--accent);border:1px solid #bbb;border-radius:5px;padding:2px 10px;font-size:14px}
 .intro{display:block}
 aside{border-right:1px solid var(--line);padding-right:clamp(16px,2vw,32px)}
 .profile{padding-bottom:12px}
 .contact{margin:0 0 20px}
-.contact dt{color:#536875;font-size:13px;margin-top:10px}
+.contact dt{color:#000;font-size:13px;margin-top:10px}
 .contact dd{margin:0;overflow-wrap:anywhere}
 .cv{padding:16px 0}
 .cv ol{list-style:none;padding:0;margin:10px 0}
