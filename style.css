@@ -74,3 +74,8 @@ aside :is(p, dt, dd, small, a, a:hover) { color: inherit; }
   letter-spacing: normal;
 }
 aside a { text-decoration: underline; text-underline-offset: .16em; }
+.contact > div { margin: 6px 0; }
+.contact dt, .contact dd { display: inline; margin: 0; }
+@media (min-width: 761px) {
+  .layout { grid-template-columns: minmax(365px, 30%) minmax(0, 1fr); }
+}
