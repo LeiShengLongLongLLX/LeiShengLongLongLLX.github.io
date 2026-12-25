@@ -65,3 +65,12 @@ aside{border-right:1px solid var(--line);padding-right:clamp(16px,2vw,32px)}
 aside{display:block;border:0;border-bottom:1px solid var(--line);padding:0;margin-bottom:24px}
 .profile{display:block;text-align:left}.profile img{margin:0 0 8px}.brand{width:auto}.cv{margin-top:0}
 }
+
+aside { color: #000; }
+aside .profile h2,
+aside :is(p, dt, dd, small, a, a:hover) { color: inherit; }
+.layout aside :is(p, dt, dd, small, a) {
+  font: 400 16px/1.8 "Microsoft YaHei", "微软雅黑", sans-serif;
+  letter-spacing: normal;
+}
+aside a { text-decoration: underline; text-underline-offset: .16em; }
